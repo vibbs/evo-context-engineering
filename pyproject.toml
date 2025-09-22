@@ -1,0 +1,29 @@
+[project]
+name = "evo-context-engineering"
+version = "0.1.0"
+description = "Code examples for 'The Evolution to Context Engineering & RAG' blog article"
+readme = "README.md"
+requires-python = ">=3.13.2"
+dependencies = [
+    "openai>=1.35.0",
+    "python-dotenv>=1.0.0",
+    "rich>=13.7.0",
+    "pydantic>=2.7.0",
+    "httpx>=0.27.0",
+    "chromadb>=0.5.0",
+]
+
+[tool.uv]
+dev-dependencies = [
+    "pytest>=8.0.0",
+    "black>=24.0.0",
+    "ruff>=0.4.0",
+]
+
+[tool.ruff]
+line-length = 88
+target-version = "py313"
+
+[tool.black]
+line-length = 88
+target-version = ["py313"]
