@@ -245,6 +245,13 @@ This project is provided for educational purposes. Please check individual libra
 
 Each example directory contains its own detailed README with specific instructions and concepts. Start there for detailed information about each technique.
 
+Also, sample outputs and screenshots are provided in the respective example folders to illustrate expected behavior.
+
 ---
 
+Built with ❤️ by [Vaibhav Doddihal](https://www.linkedin.com/in/vaibhavdod/) | [BlockSimplified](https://www.blocksimplified.com/)
+
+
 **Happy coding! 🚀** Explore the evolution from basic LLM usage to sophisticated RAG systems with proper evaluation and best practices.
+
+In future updates, we will start using frameworks like LangChain and LlamaIndex to further enhance these examples.
