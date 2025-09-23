@@ -4,7 +4,7 @@ This repository contains practical code examples demonstrating the evolution fro
 
 ## 🎯 Purpose
 
-This repository supports a blog article titled "The Evolution to Context Engineering & RAG" and provides hands-on examples of:
+This repository supports a blog article titled ["The Evolution to Context Engineering & RAG"](https://www.blocksimplified.com/blog/the-evolution-to-context-engineering-and-rag) and provides hands-on examples of:
 
 - Basic LLM usage without retrieval
 - RAG implementation with vector databases
